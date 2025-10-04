@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css"/>
+    <link rel="stylesheet" href="style.css">
+    <title>Bloom Byte</title>
+</head>
+<body>
+    
+    <header class="header">
+        <a href="#team" class="logo" >BLOOM BYTE</a>
+        <nav>
+            <a href="#home" class="link" >Home</a>
+            <a href="#team" class="link" >Team</a>
+            <a href="#projects"class="link" >Works</a>
+            <a href="#content"class="link" >Content</a>
+        </nav>
+    </header>
+    <section class="main" id="home"  class="contenr" data-aos-delay="90" data-aos="fade-up" >
+        <div class="contenr">
+            <img src="BLOOM BYTE.png" class="img-main">
+            <p class="title">We are BloomByte, a small team making fun games with fresh ideas and teamwork.</p>
+        </div>
+    </section>
+    <section class="team" id="team">
+        <h3 class="titel-sc">Team</h3>
+        <div class="cards">
+            <div class="card">
+                <h2>arts:</h2>
+                <h3 class="name-c">hamza</h3>
+                <h3 class="name-c">joury</h3>
+            </div>
+            <div class="card">
+                <h2>sound design:</h2>
+                <h3 class="name-c">AhmedxRNMD</h3>
+            </div>
+            <div class="card">
+                <h2>programming:</h2>
+                <h3 class="name-c">hamza</h3>
+                <h3 class="name-c">Leedo_Code</h3>
+                <h3 class="name-c">ori</h3>
+            </div>
+            <div class="card">
+                <h2>voice acting:</h2>
+                <h3 class="name-c">YBH</h3>
+            </div>
+        </div>
+    </section>
+    <section class="content" id="content" data-aos-delay="90" data-aos="flip-right" >
+        <h3 class="titel-sc">content</h3>
+        <div class="cards">
+            <div class="card-c">
+                    <form id="contact-form">
+                        <input type="hidden" name="to_email" value="bkoor223355@gmail.com">
+                        <h3 data-i18n="name" >:Name</h3>
+                        <input class="text" type="text" name="user_name" required>
+                        <h3 data-i18n="email">:Email address</h3>
+                        <input class="text" type="email" name="user_email" required>
+                        <h3 data-i18n="message" >:message</h3>
+                        <textarea class="text" name="message" required></textarea>
+                        <button data-i18n="Send" class="btn" type="submit">Send</button>
+                    </form>
+                    <p data-i18n="status" id="status">Status</p>
+                </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <h3 class="text-footer">copyrights @<span> Bloom Byte</span></h3>
+    </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="main.js"></script>
+<script>
+    AOS.init({
+        duration: 1000, 
+        once: false     
+    });
+</script>
+</body>
+</html>
